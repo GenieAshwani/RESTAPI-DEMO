@@ -1,0 +1,6 @@
+com\demo\restapi\service\ProductService.class
+com\demo\restapi\controller\ProductController.class
+com\demo\restapi\RestApiDemoApplication.class
+com\demo\restapi\model\Product.class
+com\demo\restapi\util\JsonUtil.class
+com\demo\restapi\repository\InMemoryProductRepository.class
